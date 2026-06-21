@@ -1,0 +1,2943 @@
+
+===============================================================================================
+📋 CONSOLIDATED PIPELINE SUMMARY - Generated: 2026-06-21 04:48:56
+===============================================================================================
+JOB TITLE                                          | LOCATION BOUNDS                | TALLY
+-----------------------------------------------------------------------------------------------
+Software Developer                                 | Toronto, Ontario               | 12   
+Software Engineer                                  | Toronto, Ontario               | 12   
+DevOps Engineer                                    | Toronto, Ontario               | 10   
+Salesforce Marketing Cloud Developer               | Toronto, Ontario               | 3    
+Software Developer                                 | Kitchener, Waterloo region     | 3    
+Cloud DevOps Engineer                              | Toronto, Ontario               | 2    
+Co-Op Student - Software Engineer                  | Cambridge, Waterloo region     | 2    
+Data Engineer                                      | Toronto, Ontario               | 2    
+Embedded Systems Engineer                          | Hamilton, Hamilton region      | 2    
+Intermediate Software Developer - .NET / AWS ...   | Waterloo, Waterloo region      | 2    
+Java Engineer                                      | Mississauga, Peel region       | 2    
+Machine Learning Engineer                          | Milton, Halton                 | 2    
+Platform Engineer                                  | Hamilton, Hamilton region      | 2    
+Platform Engineer - Hybrid Work                    | Brampton, Peel region          | 2    
+Process / Applications Engineer                    | Burlington, Halton             | 2    
+RF, Power & High-Voltage Engineering Intern (...   | Georgetown, Halton             | 2    
+Software Developer                                 | Etobicoke, Toronto             | 2    
+Software Developer                                 | Mississauga, Peel region       | 2    
+Software Developer (Toronto)                       | Toronto, Ontario               | 2    
+Software Development Engineer in Test              | Kitchener, Waterloo region     | 2    
+Software Engineer                                  | Grimsby, Niagara               | 2    
+Software Engineer                                  | Hamilton, Hamilton region      | 2    
+Software Engineer                                  | Mississauga, Peel region       | 2    
+Systems Analyst                                    | Brampton, Peel region          | 2    
+Technical Writer II                                | Burlington, Halton             | 2    
+.Net Engineer/Angular/ 6 Month Contract            | Guelph, Wellington region      | 1    
+25-026 DevOps Engineer                             | Toronto, Ontario               | 1    
+AI Systems Engineer                                | Kitchener, Waterloo region     | 1    
+AI/ML DevOps Engineer                              | Toronto, Ontario               | 1    
+AMR Systems Integrator                             | Waterloo, Waterloo region      | 1    
+AVP, Software Developer                            | Toronto, Ontario               | 1    
+AWS Backend Developer                              | Toronto, Ontario               | 1    
+AWS DevOps Engineer – AWS CDK & GitHub Actions     | East York, Toronto             | 1    
+Agentic Software Engineer                          | North York, Toronto            | 1    
+Alectra | Design Technologist (PWU)                | Brampton, Peel region          | 1    
+Application Development & Support Specialist       | Burlington, Halton             | 1    
+Application Specialist                             | Hamilton region, Ontario       | 1    
+Applied AI Engineer                                | Kitchener, Waterloo region     | 1    
+Assembly Controls Engineer                         | Cambridge, Waterloo region     | 1    
+Back End Developer                                 | Toronto, Ontario               | 1    
+Business Development Representative - Google ...   | Davisville, City of Toronto    | 1    
+C++ Software Engineer                              | Mississauga, Peel region       | 1    
+CRM Specialist                                     | Stoney Creek, Hamilton re...   | 1    
+Cloud DevOps Engineer                              | Kitchener, Waterloo region     | 1    
+Cloud DevOps Engineer                              | Waterloo, Waterloo region      | 1    
+Cloud Engineer                                     | Toronto, Ontario               | 1    
+Cloud Security Engineer - BFSI - 0604 AS 6         | Brampton, Peel region          | 1    
+Cloud Security Engineer - BFSI - 0604 AS 6         | Mississauga, Peel region       | 1    
+Co-Op Electrical Engineer                          | Oakville, Halton               | 1    
+Co-Op Embedded Software Engineer                   | Oakville, Halton               | 1    
+Co-Op Full Stack Developer                         | Oakville, Halton               | 1    
+Data Engineer                                      | Cambridge, Waterloo region     | 1    
+Data Engineer-Washington DC                        | Brantford, Brant region        | 1    
+Data Engineer-Washington DC                        | Burlington, Halton             | 1    
+Data Scientist                                     | Cambridge, Waterloo region     | 1    
+Database Administrator                             | Kitchener, Waterloo region     | 1    
+Database Administrator                             | Waterloo, Waterloo region      | 1    
+DevOps & Security Engineer                         | Toronto, Ontario               | 1    
+DevOps Data Engineer                               | Toronto, Ontario               | 1    
+DevOps Engineer                                    | Brampton, Peel region          | 1    
+DevOps Engineer                                    | The Beaches, City of Toronto   | 1    
+DevOps Engineer (CI/CD & DevSecOps)                | Toronto, Ontario               | 1    
+DevOps Engineer (Network and Cloud Operations)     | Toronto, Ontario               | 1    
+DevOps Engineer - 6 Months Contract                | Richmond Hill, York region     | 1    
+DevOps Engineer - Ansible Developer                | Toronto, Ontario               | 1    
+DevOps Engineer - Canada Wide                      | Toronto, Ontario               | 1    
+DevOps Engineer - Hybrid                           | Toronto, Ontario               | 1    
+DevOps Engineer - New Grad 2026                    | Toronto, Ontario               | 1    
+DevOps Engineer I                                  | Richmond Hill, York region     | 1    
+DevOps Engineer – JBoss, Java Migration & SSO...   | Toronto, Ontario               | 1    
+DevOps Engineer – Mobile Platforms                 | Toronto, Ontario               | 1    
+Devops Engineer                                    | Toronto, Ontario               | 1    
+Dispatcher                                         | Brampton, Peel region          | 1    
+ENGINEER III TECHNICAL SERVICES                    | Bolton, Peel region            | 1    
+Embedded Software Engineer                         | Richmond Hill, York region     | 1    
+Embedded Systems Developer - Medical Robotics      | Dovercourt Village, City ...   | 1    
+Embedded Systems Validation & Integration Eng...   | Brampton, Peel region          | 1    
+Engineer, AI & Software Testing                    | Christie, City of Toronto      | 1    
+Enterprise Account Executive                       | Toronto, Ontario               | 1    
+Enterprise Application DevOps Engineer             | Toronto, Ontario               | 1    
+Executive Vice President (EVP), Global Sales       | Mississauga, Peel region       | 1    
+Firmware Developer                                 | Waterloo, Waterloo region      | 1    
+Founding Business Development Rep (AI Cloud U...   | Toronto, Ontario               | 1    
+Frontend Software Engineer                         | Mississauga, Peel region       | 1    
+Full Stack .NET Developer                          | Regent Park, City of Toronto   | 1    
+Full Stack Engineer                                | Dundas, Hamilton region        | 1    
+GIS & Utility Systems Integration Engineer         | Bolton, Peel region            | 1    
+Generative AI Cloud Operations Engineer - Evi...   | Mississauga, Peel region       | 1    
+Graduate Sales Development Representative - C...   | Toronto, Ontario               | 1    
+GrandBridge Energy | Power Distribution Engineer   | Brantford, Brant region        | 1    
+HMI Developer - Medical Robotics                   | Dovercourt Village, City ...   | 1    
+IT Consultant                                      | Brampton, Peel region          | 1    
+Instrument Operator Technician (1 Year Contra...   | Oakville, Halton               | 1    
+Intermediate AI-Enabled DevOps Engineer            | Mississauga, Peel region       | 1    
+Intermediate Software Developer                    | Church and Wellesley, Cit...   | 1    
+Intermediate Software Engineer                     | Toronto, Ontario               | 1    
+JAVA Full Stack                                    | Toronto, Ontario               | 1    
+Java Application Engineer                          | Toronto, Ontario               | 1    
+Junior Full Stack Developer (.NET / Cloud)         | Aurora, York region            | 1    
+Junior Full Stack Developer (.NET / Cloud)         | Concord, York region           | 1    
+Junior Full Stack Developer (.NET / Cloud)         | Maple, York region             | 1    
+Junior Full Stack Developer (.NET / Cloud)         | Newmarket, York region         | 1    
+Junior Full Stack Developer (.NET / Cloud)         | Vaughan, York region           | 1    
+Kafka DevOps Engineer                              | Mississauga, Peel region       | 1    
+MSP Technician                                     | Hamilton, Hamilton region      | 1    
+Machine Learning Engineer                          | Etobicoke, Toronto             | 1    
+Marketing Specialist                               | Mississauga, Peel region       | 1    
+Mechanical Engineering Draftsperson                | Cambridge, Waterloo region     | 1    
+Mechanical Production Tech                         | Burlington, Halton             | 1    
+Oracle Certified Java Developer                    | Brampton, Peel region          | 1    
+Perception Software Engineer                       | Toronto, Ontario               | 1    
+Platform DevOps Engineer - Toronto, ON - DESS      | Brampton, Peel region          | 1    
+Platform DevOps Engineer - Toronto, ON - DESS      | Burlington, Halton             | 1    
+Platform DevOps Engineer - Toronto, ON - DESS      | Mississauga, Peel region       | 1    
+Platform DevOps Engineer - Toronto, ON - DESS      | Toronto, Ontario               | 1    
+Platform Reliability Engineer - Toronto, ON -...   | Brampton, Peel region          | 1    
+Platform Reliability Engineer - Toronto, ON -...   | Burlington, Halton             | 1    
+Platform Reliability Engineer - Toronto, ON -...   | Mississauga, Peel region       | 1    
+Power Distribution Engineer                        | Brantford, Brant region        | 1    
+Principle Systems Engineer                         | Woodbridge, York region        | 1    
+Process Engineer (1 year Fixed Term)               | Burlington, Halton             | 1    
+Product Engineer                                   | Kitchener, Waterloo region     | 1    
+Production Engineer                                | Burlington, Halton             | 1    
+SAP S/4HANA Materials Management (MM) Functio...   | Etobicoke, Toronto             | 1    
+SAP S/4HANA Materials Management (MM) Functio...   | Mississauga, Peel region       | 1    
+SAP S/4HANA Production Planning (PP) Function...   | Etobicoke, Toronto             | 1    
+SAP S/4HANA Production Planning (PP) Function...   | Mississauga, Peel region       | 1    
+SCADA/MES Software Developer - Industrial Aut...   | Cambridge, Waterloo region     | 1    
+SFMC Developer                                     | Toronto, Ontario               | 1    
+SFMC/Data Cloud Developer                          | Toronto, Ontario               | 1    
+Salesforce Developer – Financial Services Clo...   | Toronto, Ontario               | 1    
+Salesforce Marketing Cloud Developer               | Mississauga, Peel region       | 1    
+Salesforce Solutions Associate                     | Burlington, Halton             | 1    
+Scheduler                                          | Alliston, Simcoe region        | 1    
+Scientist, Radiochemistry                          | Hamilton region, Ontario       | 1    
+Security Software Developer                        | Unionville, York region        | 1    
+Software Developer                                 | Lawrence Park, City of To...   | 1    
+Software Developer                                 | Stouffville, York region       | 1    
+Software Developer                                 | Unionville, York region        | 1    
+Software Developer (6 Month Contract)              | Etobicoke, Toronto             | 1    
+Software Developer (Backend) - Contract - Hybrid   | Oakville, Halton               | 1    
+Software Developer (Embedded)                      | Cambridge, Waterloo region     | 1    
+Software Developer - Integration                   | Toronto, Ontario               | 1    
+Software Developer - Intermediate                  | Regent Park, City of Toronto   | 1    
+Software Developer II                              | Burlington, Halton             | 1    
+Software Developer II                              | Toronto, Ontario               | 1    
+Software Developer III                             | Toronto, Ontario               | 1    
+Software Developer, Provisioning                   | Toronto, Ontario               | 1    
+Software Development Contractor                    | Toronto, Ontario               | 1    
+Software Development Intern                        | Etobicoke, Toronto             | 1    
+Software Engineer                                  | Burlington, Halton             | 1    
+Software Engineer                                  | Guelph, Wellington region      | 1    
+Software Engineer                                  | Swansea, City of Toronto       | 1    
+Software Engineer                                  | Waterloo, Waterloo region      | 1    
+Software Engineer - API                            | Concord, York region           | 1    
+Software Engineer - Open Data Platform (ODP)       | Kitchener, Waterloo region     | 1    
+Software Engineer L2-4                             | Kitchener, Waterloo region     | 1    
+Software Engineer – Threat Protection (C++)        | Waterloo, Waterloo region      | 1    
+Software Engineer, AI                              | Toronto, Ontario               | 1    
+Software Engineer, Business Automation             | Kitchener, Waterloo region     | 1    
+Software Engineer, Education                       | Toronto, Ontario               | 1    
+Software Engineer, Internal Tools                  | Kitchener, Waterloo region     | 1    
+Software Engineer, Platform - Waterloo, Canada     | Waterloo, Waterloo region      | 1    
+Software Engineer, Products                        | Kitchener, Waterloo region     | 1    
+Software Engineer, Security                        | Toronto, Ontario               | 1    
+Software Engineering Applications Administrat...   | Brampton, Peel region          | 1    
+Software Engineering Applications Administrat...   | Mississauga, Peel region       | 1    
+Software Engineering Co-op                         | Kitchener, Waterloo region     | 1    
+Specialist, Project Engineering                    | Waterdown, Halton              | 1    
+Student, Traffic Engineering                       | Caledon East, Peel region      | 1    
+Systems Developer - Guidewire                      | Guelph, Wellington region      | 1    
+Tax Accountant                                     | Burlington, Halton             | 1    
+Technology Analyst - Angular Developer             | Mississauga, Peel region       | 1    
+Technology Analyst - Java Developer                | Mississauga, Peel region       | 1    
+Technology and Innovation - Salesforce Develo...   | Toronto, Ontario               | 1    
+Test Development Engineer                          | Burlington, Halton             | 1    
+User support technician                            | Hamilton region, Ontario       | 1    
+Warehouse Control System (WCS) Developer - As...   | Brantford, Brant region        | 1    
+evTOC Applications Engineer                        | Burlington, Halton             | 1    
+-----------------------------------------------------------------------------------------------
+🚀 GRAND TOTAL UNIQUE ACTIVE OPPORTUNITIES ACCESSIBLE: 234
+===============================================================================================
+
+🔗 ACCESSIBLE APPLICATION DIRECTORY INDEX
+===============================================================================================
+[1] Software Engineer
+    🏢 Company:  Parallelz
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5752228563?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[2] Software Engineer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5738168620?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[3] Software Engineer
+    🏢 Company:  Rockstar
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5441676962?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[4] Software Engineer
+    🏢 Company:  Fiserv
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744299794?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[5] Software Engineer
+    🏢 Company:  RBGlobal
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5703801168?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[6] Software Engineer
+    🏢 Company:  Alquemy
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5764667329?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[7] Software Engineer
+    🏢 Company:  Parallelz
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5753078394?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[8] Software Engineer
+    🏢 Company:  Partner Experience XML Feed
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/4801468900?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[9] Software Engineer
+    🏢 Company:  PocketHealth
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5758940917?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[10] Software Engineer
+    🏢 Company:  Marble Technology
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5750982141?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[11] Software Engineer
+    🏢 Company:  Roadpost
+    📍 Location: Swansea, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5716191389?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[12] Software Engineer
+    🏢 Company:  Relay
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5398933961?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[13] Software Engineer
+    🏢 Company:  RBGlobal
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5703832193?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[14] Software Engineer
+    🏢 Company:  Magical
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769690023?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[15] Software Engineer
+    🏢 Company:  RAVL
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751069723?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[16] Software Engineer
+    🏢 Company:  AutoTrader.ca
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5763802660?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[17] Embedded Software Engineer
+    🏢 Company:  ExtentCom
+    📍 Location: Richmond Hill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5254646475?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[18] Software Engineer, AI
+    🏢 Company:  Calabrio
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5753322583?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[19] Software Engineer - API
+    🏢 Company:  CMiC
+    📍 Location: Concord, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742776624?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[20] C++ Software Engineer
+    🏢 Company:  Aversan
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5744857292?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[21] Intermediate Software Engineer
+    🏢 Company:  Jobber
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5703963457?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[22] Agentic Software Engineer
+    🏢 Company:  Insight Global
+    📍 Location: North York, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5717641057?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[23] Software Engineer, Security
+    🏢 Company:  Cohere
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5605067921?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[24] Perception Software Engineer
+    🏢 Company:  Indie Semiconductor
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754735654?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[25] Software Engineer, Education
+    🏢 Company:  Autodesk
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5761048951?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[26] Software Engineering Applications Administrator - SEAA 0603 RD05
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5751834615?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[27] RF, Power & High-Voltage Engineering Intern (12-16 Months)
+    🏢 Company:  Communications & Power Industries
+    📍 Location: Georgetown, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5669954660?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[28] RF, Power & High-Voltage Engineering Intern (12-16 Months)
+    🏢 Company:  Communications and Power Ind. Canada Inc
+    📍 Location: Georgetown, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765479867?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[29] Platform Engineer - Hybrid Work
+    🏢 Company:  Sowelo Consulting sp. z o.o.
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768361247?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[30] Platform Engineer - Hybrid Work
+    🏢 Company:  Sowelo Consulting
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769734809?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[31] Student, Traffic Engineering
+    🏢 Company:  Town of Caledon
+    📍 Location: Caledon East, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763800296?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[32] ENGINEER III TECHNICAL SERVICES
+    🏢 Company:  Kingspan Insulated Panels Ltd
+    📍 Location: Bolton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5762428814?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[33] Alectra | Design Technologist (PWU)
+    🏢 Company:  The MEARIE Group
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754816746?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[34] Software Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5766996082?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[35] Software Engineer
+    🏢 Company:  Gateway Services
+    📍 Location: Guelph, Wellington region
+    🔗 Direct Link: https://www.adzuna.ca/details/5664017526?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[36] Software Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769275582?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[37] Frontend Software Engineer
+    🏢 Company:  Themis Intelligence
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763516402?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[38] Co-Op Student - Software Engineer
+    🏢 Company:  MealSuite
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765614961?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[39] Co-Op Embedded Software Engineer
+    🏢 Company:  Gastronomous Technologies Inc.
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765480631?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[40] Co-Op Student - Software Engineer
+    🏢 Company:  MealSuite
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767988693?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[41] Software Engineering Applications Administrator - SEAA 0603 RD05
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5751837886?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[42] Engineer, AI & Software Testing
+    🏢 Company:  Magna International
+    📍 Location: Christie, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5694739551?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[43] Embedded Systems Developer - Medical Robotics
+    🏢 Company:  Able Innovations
+    📍 Location: Dovercourt Village, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5726598188?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[44] Java Engineer
+    🏢 Company:  Recutify Inc.
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768253839?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[45] Assembly Controls Engineer
+    🏢 Company:  Jatca
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5609225586?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[46] Instrument Operator Technician (1 Year Contract- 1st and 2nd Shift)
+    🏢 Company:  Vital Bio
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5750921804?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[47] HMI Developer - Medical Robotics
+    🏢 Company:  Able Innovations
+    📍 Location: Dovercourt Village, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5730170740?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[48] Principle Systems Engineer
+    🏢 Company:  PerkinElmer
+    📍 Location: Woodbridge, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5690128398?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[49] Platform Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765784224?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[50] Data Engineer-Washington DC
+    🏢 Company:  Serco
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5722611143?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[51] SAP S/4HANA Production Planning (PP) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763519301?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[52] SAP S/4HANA Materials Management (MM) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5763831995?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[53] SAP S/4HANA Production Planning (PP) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5763828475?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[54] SAP S/4HANA Materials Management (MM) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763517591?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[55] Embedded Systems Engineer
+    🏢 Company:  SHOTOVER Systems
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5758999410?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[56] Embedded Systems Engineer
+    🏢 Company:  Shotover Systems
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5758314252?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[57] Software Engineer
+    🏢 Company:  Canon Medical Informatics
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5771062037?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[58] Software Engineer, Products
+    🏢 Company:  Jetson Home
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5744483370?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[59] Software Engineer, Internal Tools
+    🏢 Company:  Cambio AI Inc.
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742726041?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[60] Software Engineer L2-4
+    🏢 Company:  Cambio AI
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5743856053?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[61] Software Engineering Co-op
+    🏢 Company:  Acceldata
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5725364407?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[62] Software Engineer, Business Automation
+    🏢 Company:  Jetson Home
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5745464768?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[63] Software Engineer – Threat Protection (C++)
+    🏢 Company:  McAfee
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769682747?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[64] Software Engineer, Platform - Waterloo, Canada
+    🏢 Company:  Speechify
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5706499389?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[65] Software Engineer - Open Data Platform (ODP)
+    🏢 Company:  Acceldata
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5465916153?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[66] Software Development Engineer in Test
+    🏢 Company:  Dialpad
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5738649193?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[67] Software Development Engineer in Test
+    🏢 Company:  Dialpad
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5631042641?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[68] Cloud DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5756170707?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[69] Cloud DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5756166818?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[70] Database Administrator
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5739644250?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[71] Database Administrator
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5739647141?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[72] Intermediate Software Developer - .NET / AWS / Full Stack
+    🏢 Company:  Airbus
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5730695682?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[73] Applied AI Engineer
+    🏢 Company:  Jetson Home
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5745470557?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[74] Intermediate Software Developer - .NET / AWS / Full Stack
+    🏢 Company:  Airbus
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5675511894?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[75] Warehouse Control System (WCS) Developer - Associate
+    🏢 Company:  Cognizant
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5745968619?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[76] Data Engineer-Washington DC
+    🏢 Company:  Serco
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5722611149?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[77] Product Engineer
+    🏢 Company:  FluidAI Medical
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5713879424?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[78] Data Engineer
+    🏢 Company:  Gore Mutual Insurance
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769274782?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[79] Software Developer
+    🏢 Company:  Bridgeport Crew
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5751023874?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[80] Power Distribution Engineer
+    🏢 Company:  GrandBridge Corporation
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768480305?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[81] Software Developer
+    🏢 Company:  BinSentry
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5757661452?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[82] Software Developer
+    🏢 Company:  BinSentry
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5750409326?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[83] AI Systems Engineer
+    🏢 Company:  Dialpad
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5737500287?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[84] SCADA/MES Software Developer - Industrial Automation
+    🏢 Company:  Great Lakes Group
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765481331?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[85] Data Scientist
+    🏢 Company:  ATS Automation
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754418310?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[86] Firmware Developer
+    🏢 Company:  onsemi
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5743802555?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[87] AMR Systems Integrator
+    🏢 Company:  Samuel, Son & Co
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5731687342?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[88] DevOps Engineer
+    🏢 Company:  Sapsol Technologies Inc
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5347907736?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[89] DevOps Engineer
+    🏢 Company:  OceanMD
+    📍 Location: The Beaches, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5711916072?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[90] DevOps Engineer
+    🏢 Company:  Pillway
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742112375?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[91] Devops Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767704234?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[92] DevOps Engineer
+    🏢 Company:  Broadridge
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5595701915?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[93] DevOps Engineer
+    🏢 Company:  Hanley Wood Media Inc
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5701741618?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[94] DevOps Engineer
+    🏢 Company:  Miratech
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5741113459?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[95] DevOps Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5679990052?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[96] DevOps Engineer
+    🏢 Company:  ShyftLabs
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5752285714?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[97] DevOps Engineer
+    🏢 Company:  OMERS
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5739115735?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[98] DevOps Engineer
+    🏢 Company:  S&P Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5648237065?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[99] DevOps Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754093313?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[100] DevOps Engineer
+    🏢 Company:  Capgemini
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5740771953?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[101] Cloud DevOps Engineer
+    🏢 Company:  Forhyre
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/3247271440?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[102] Cloud DevOps Engineer
+    🏢 Company:  Forhyre
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744482944?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[103] DevOps Engineer I
+    🏢 Company:  Paymentus
+    📍 Location: Richmond Hill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5694790641?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[104] Kafka DevOps Engineer
+    🏢 Company:  Citigroup
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5599802837?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[105] DevOps Engineer - Hybrid
+    🏢 Company:  Jay Analytix
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754281706?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[106] DevOps Engineer - Ansible Developer
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5742022842?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[107] DevOps Engineer – Mobile Platforms
+    🏢 Company:  Tangentia
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744861941?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[108] 25-026 DevOps Engineer
+    🏢 Company:  Morson
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5051974158?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[109] AI/ML DevOps Engineer
+    🏢 Company:  CI Financial
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5665696843?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[110] DevOps Engineer - Canada Wide
+    🏢 Company:  Newton
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5680555049?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[111] Enterprise Application DevOps Engineer
+    🏢 Company:  eBay
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5728455822?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[112] DevOps Engineer (CI/CD & DevSecOps)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751629278?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[113] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754286133?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[114] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5754297623?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[115] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754285294?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[116] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754288834?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[117] DevOps Engineer - 6 Months Contract
+    🏢 Company:  Venterra Realty
+    📍 Location: Richmond Hill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5757644661?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[118] Intermediate AI-Enabled DevOps Engineer
+    🏢 Company:  PointClickCare
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5709624627?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[119] DevOps Engineer - New Grad 2026
+    🏢 Company:  Cerebras
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751077087?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[120] AWS DevOps Engineer – AWS CDK & GitHub Actions
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: East York, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5766299790?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[121] DevOps Engineer (Network and Cloud Operations)
+    🏢 Company:  Healthcare of Ontario Pension Plan
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5589673512?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[122] DevOps Engineer – JBoss, Java Migration & SSO (RHEL 9)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5752617735?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[123] DevOps & Security Engineer
+    🏢 Company:  Reflow
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5722067751?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[124] Platform Reliability Engineer - Toronto, ON - PESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754302242?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[125] Platform Reliability Engineer - Toronto, ON - PESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754310744?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[126] Platform Reliability Engineer - Toronto, ON - PESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5754309187?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[127] Software Developer
+    🏢 Company:  Equitable Bank
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767156748?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[128] Software Developer
+    🏢 Company:  ShyftLabs
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5746736815?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[129] Software Developer
+    🏢 Company:  Profound Medical
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769272872?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[130] Software Developer
+    🏢 Company:  Profound Medical
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5770942402?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[131] Software Developer
+    🏢 Company:  Air-tek
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5576463332?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[132] Software Developer
+    🏢 Company:  Sync.com
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5679481429?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[133] Software Developer
+    🏢 Company:  Advanced Tech Search - QuantumScale
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5746372438?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[134] Software Developer
+    🏢 Company:  Conavi Medical
+    📍 Location: Lawrence Park, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5695933544?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[135] Software Developer
+    🏢 Company:  Conavi Medical
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5756168973?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[136] Software Developer
+    🏢 Company:  Part3
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5007625630?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[137] Software Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5679990050?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[138] Software Developer
+    🏢 Company:  BMO
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5749747081?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[139] Software Developer
+    🏢 Company:  Sync.com
+    📍 Location: Unionville, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5594732067?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[140] Software Developer
+    🏢 Company:  Fidelity International
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5704720606?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[141] Software Developer
+    🏢 Company:  7shifts
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5765983977?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[142] Software Developer
+    🏢 Company:  Courtney1
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754845819?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[143] Software Developer
+    🏢 Company:  Autodesk
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5722607604?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[144] Software Developer
+    🏢 Company:  Meridian Credit Union Limited
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5760482557?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[145] Software Developer - Integration
+    🏢 Company:  Genetec
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5742061092?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[146] Software Developer - Intermediate
+    🏢 Company:  Innosystech Inc
+    📍 Location: Regent Park, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5770837311?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[147] Security Software Developer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Unionville, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768360912?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[148] Software Developer II
+    🏢 Company:  Bentley Systems
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5691771719?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[149] Software Developer III
+    🏢 Company:  Moneris
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5739141963?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[150] AVP, Software Developer
+    🏢 Company:  State Street
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769791720?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[151] Software Developer (Toronto)
+    🏢 Company:  DV Trading
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5713890455?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[152] Software Developer (Toronto)
+    🏢 Company:  DV Trading
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5745463164?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[153] Software Development Contractor
+    🏢 Company:  Releady
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5694833695?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[154] Software Developer II
+    🏢 Company:  Moneris
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5735478030?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[155] Software Developer
+    🏢 Company:  Portfolio+
+    📍 Location: Stouffville, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5718811904?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[156] Software Developer, Provisioning
+    🏢 Company:  Robinhood
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5743833745?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[157] Intermediate Software Developer
+    🏢 Company:  Environics Analytics
+    📍 Location: Church and Wellesley, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5767161522?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[158] Embedded Systems Validation & Integration Engineer
+    🏢 Company:  Finlink Group
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763518436?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[159] Scheduler
+    🏢 Company:  Stevenson Memorial Hospital
+    📍 Location: Alliston, Simcoe region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769741607?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[160] Dispatcher
+    🏢 Company:  Dr HVAC
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765480439?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[161] Systems Analyst
+    🏢 Company:  Maritime Ontario Freightworks
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742112807?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[162] Systems Analyst
+    🏢 Company:  Maritime Ontario Freightworks
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765475998?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[163] GIS & Utility Systems Integration Engineer
+    🏢 Company:  Qualus
+    📍 Location: Bolton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5766401875?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[164] Software Developer (Embedded)
+    🏢 Company:  ATS Automation
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5713644938?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[165] Software Development Intern
+    🏢 Company:  Birdseye Solutions
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5760464304?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[166] Software Developer (Backend) - Contract - Hybrid
+    🏢 Company:  Pelmorex
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5753600852?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[167] Software Developer (6 Month Contract)
+    🏢 Company:  Meridian Credit Union Limited
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5746737062?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[168] Java Engineer
+    🏢 Company:  TalentOla
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769543035?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[169] IT Consultant
+    🏢 Company:  Pierre Strand
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5329722773?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[170] Mechanical Engineering Draftsperson
+    🏢 Company:  Mafna Air Technologies Inc
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5680432267?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[171] Technology Analyst - Angular Developer
+    🏢 Company:  Infosys
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5760482751?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[172] Technology Analyst - Java Developer
+    🏢 Company:  Infosys
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5760475122?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[173] Technical Writer II
+    🏢 Company:  Bentley Systems
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5707369432?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[174] Technical Writer II
+    🏢 Company:  Bentley Systems
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5709108336?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[175] Test Development Engineer
+    🏢 Company:  TransUnion
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5752406526?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[176] .Net Engineer/Angular/ 6 Month Contract
+    🏢 Company:  Kelly Services
+    📍 Location: Guelph, Wellington region
+    🔗 Direct Link: https://www.adzuna.ca/details/5761049194?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[177] User support technician
+    🏢 Company:  Not Listed
+    📍 Location: Hamilton region, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5716596164?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[178] Co-Op Electrical Engineer
+    🏢 Company:  Gastronomous Technologies Inc.
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765481217?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[179] Marketing Specialist
+    🏢 Company:  Appficiency
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769270490?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[180] Application Development & Support Specialist
+    🏢 Company:  PHD Solutions
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5761230003?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[181] CRM Specialist
+    🏢 Company:  VDI Networks
+    📍 Location: Stoney Creek, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769274145?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[182] Production Engineer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765784191?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[183] evTOC Applications Engineer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5726215648?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[184] Process / Applications Engineer
+    🏢 Company:  Anaergia
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5650484538?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[185] Process / Applications Engineer
+    🏢 Company:  Anaergia
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5747442662?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[186] MSP Technician
+    🏢 Company:  NetAccess Systems Inc.
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5746375018?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[187] Software Engineer
+    🏢 Company:  Advanced Office Solutions
+    📍 Location: Grimsby, Niagara
+    🔗 Direct Link: https://www.adzuna.ca/details/5742554316?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[188] Software Engineer
+    🏢 Company:  AOS
+    📍 Location: Grimsby, Niagara
+    🔗 Direct Link: https://www.adzuna.ca/details/5746759455?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[189] Scientist, Radiochemistry
+    🏢 Company:  AstraZeneca
+    📍 Location: Hamilton region, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5749734291?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[190] Application Specialist
+    🏢 Company:  Hamilton Health Sciences
+    📍 Location: Hamilton region, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767211242?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[191] Process Engineer (1 year Fixed Term)
+    🏢 Company:  onsemi
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5754729358?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[192] Platform Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767973752?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[193] Co-Op Full Stack Developer
+    🏢 Company:  Gastronomous Technologies Inc.
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765480797?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[194] GrandBridge Energy | Power Distribution Engineer
+    🏢 Company:  The MEARIE Group
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768496578?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[195] Full Stack Engineer
+    🏢 Company:  Canada Coaster
+    📍 Location: Dundas, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5758356212?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[196] Tax Accountant
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5662044718?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[197] Specialist, Project Engineering
+    🏢 Company:  L3Harris
+    📍 Location: Waterdown, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5689540160?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[198] Mechanical Production Tech
+    🏢 Company:  Circuit Check
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5700477679?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[199] SFMC/Data Cloud Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5732181876?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[200] Salesforce Marketing Cloud Developer
+    🏢 Company:  Komforce
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5736080189?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[201] Salesforce Marketing Cloud Developer
+    🏢 Company:  Komforce
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769271363?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[202] Salesforce Marketing Cloud Developer
+    🏢 Company:  McKesson
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763834010?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[203] Salesforce Marketing Cloud Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5681958731?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[204] Business Development Representative - Google Cloud
+    🏢 Company:  Teleperformance
+    📍 Location: Davisville, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/4725861873?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[205] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Vaughan, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755406649?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[206] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Maple, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755413858?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[207] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Concord, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755400248?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[208] Data Engineer
+    🏢 Company:  Virtusa
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5728358970?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[209] Salesforce Developer – Financial Services Cloud (FSC)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5765241113?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[210] Technology and Innovation - Salesforce Developer, Revenue Cloud and CPQ
+    🏢 Company:  Riveron
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5724449585?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[211] Enterprise Account Executive
+    🏢 Company:  LocalStack
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5719845340?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[212] Data Engineer
+    🏢 Company:  Virtusa
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751025509?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[213] AWS Backend Developer
+    🏢 Company:  Lioness Strategic Solutions
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5737493705?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[214] Back End Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744299196?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[215] Founding Business Development Rep (AI Cloud US/CA)
+    🏢 Company:  Featherless AI
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5760317007?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[216] SFMC Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5755173001?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[217] Full Stack .NET Developer
+    🏢 Company:  Atlantis IT group
+    📍 Location: Regent Park, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5762670231?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[218] Salesforce Solutions Associate
+    🏢 Company:  StorageVault Canada Inc.
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5740332411?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[219] Graduate Sales Development Representative - Canada (Remote)
+    🏢 Company:  Canonical
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754286198?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[220] Java Application Engineer
+    🏢 Company:  Miratech
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5756838649?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[221] Cloud Engineer
+    🏢 Company:  GPL Technologies
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5473292006?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[222] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Aurora, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755400376?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[223] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Newmarket, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755406564?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[224] DevOps Data Engineer
+    🏢 Company:  Royal Bank of Canada
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5702771256?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[225] JAVA Full Stack
+    🏢 Company:  Virtusa
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767125317?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[226] Cloud Security Engineer - BFSI - 0604 AS 6
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5753029324?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[227] Oracle Certified Java Developer
+    🏢 Company:  Fedco International
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5232875999?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[228] Cloud Security Engineer - BFSI - 0604 AS 6
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5753071629?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[229] Machine Learning Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5703336396?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[230] Executive Vice President (EVP), Global Sales
+    🏢 Company:  Appficiency
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5761200460?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[231] Systems Developer - Guidewire
+    🏢 Company:  Co-operators Career
+    📍 Location: Guelph, Wellington region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767115379?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[232] Machine Learning Engineer
+    🏢 Company:  Magna International
+    📍 Location: Milton, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5753580455?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[233] Machine Learning Engineer
+    🏢 Company:  Magna International, Inc
+    📍 Location: Milton, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5768760089?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[234] Generative AI Cloud Operations Engineer - Evinova
+    🏢 Company:  AstraZeneca
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5648902687?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+===============================================================================================
+
+
+===============================================================================================
+📋 CONSOLIDATED PIPELINE SUMMARY - Generated: 2026-06-21 04:57:12
+===============================================================================================
+JOB TITLE (DEDUPLICATED)                           | LOCATION BOUNDS                | TALLY
+-----------------------------------------------------------------------------------------------
+Software Developer/Engineer                        | Toronto, Ontario               | 116  
+Software Developer/Engineer                        | Kitchener, Waterloo region     | 27   
+Software Developer/Engineer                        | Mississauga, Peel region       | 18   
+Software Developer/Engineer                        | Waterloo, Waterloo region      | 12   
+Software Developer/Engineer                        | Burlington, Halton             | 11   
+Software Developer/Engineer                        | Brampton, Peel region          | 9    
+Software Developer/Engineer                        | Cambridge, Waterloo region     | 7    
+Software Developer/Engineer                        | Hamilton, Hamilton region      | 6    
+Software Developer/Engineer                        | Brantford, Brant region        | 4    
+Software Developer/Engineer                        | Etobicoke, Toronto             | 4    
+Software Developer/Engineer                        | Oakville, Halton               | 4    
+Software Developer/Engineer                        | Concord, York region           | 3    
+Software Developer/Engineer                        | Guelph, Wellington region      | 3    
+Software Developer/Engineer                        | Richmond Hill, York region     | 3    
+Software Developer/Engineer                        | Bolton, Peel region            | 2    
+Software Developer/Engineer                        | Dovercourt Village, City ...   | 2    
+Software Developer/Engineer                        | Georgetown, Halton             | 2    
+Software Developer/Engineer                        | Grimsby, Niagara               | 2    
+Software Developer/Engineer                        | Milton, Halton                 | 2    
+Software Developer/Engineer                        | Regent Park, City of Toronto   | 2    
+Software Developer/Engineer                        | Unionville, York region        | 2    
+Systems Analyst                                    | Brampton, Peel region          | 2    
+Technical Writer II                                | Burlington, Halton             | 2    
+AMR Systems Integrator                             | Waterloo, Waterloo region      | 1    
+Alectra | Design Technologist (PWU)                | Brampton, Peel region          | 1    
+Application Development & Support Specialist       | Burlington, Halton             | 1    
+Application Specialist                             | Hamilton region, Ontario       | 1    
+Business Development Representative - Google ...   | Davisville, City of Toronto    | 1    
+CRM Specialist                                     | Stoney Creek, Hamilton re...   | 1    
+Data Scientist                                     | Cambridge, Waterloo region     | 1    
+Database Administrator                             | Kitchener, Waterloo region     | 1    
+Database Administrator                             | Waterloo, Waterloo region      | 1    
+Dispatcher                                         | Brampton, Peel region          | 1    
+Enterprise Account Executive                       | Toronto, Ontario               | 1    
+Executive Vice President (EVP), Global Sales       | Mississauga, Peel region       | 1    
+Founding Business Development Rep (AI Cloud U...   | Toronto, Ontario               | 1    
+Geophysicist                                       | Waterloo, Waterloo region      | 1    
+Graduate Sales Development Representative - C...   | Toronto, Ontario               | 1    
+IT Consultant                                      | Brampton, Peel region          | 1    
+Instrument Operator Technician (1 Year Contra...   | Oakville, Halton               | 1    
+JAVA Full Stack                                    | Toronto, Ontario               | 1    
+MSP Technician                                     | Hamilton, Hamilton region      | 1    
+Marketing Specialist                               | Mississauga, Peel region       | 1    
+Mechanical Production Tech                         | Burlington, Halton             | 1    
+Robotics Programmer                                | Cambridge, Waterloo region     | 1    
+SAP S/4HANA Materials Management (MM) Functio...   | Etobicoke, Toronto             | 1    
+SAP S/4HANA Materials Management (MM) Functio...   | Mississauga, Peel region       | 1    
+SAP S/4HANA Production Planning (PP) Function...   | Etobicoke, Toronto             | 1    
+SAP S/4HANA Production Planning (PP) Function...   | Mississauga, Peel region       | 1    
+Salesforce Solutions Associate                     | Burlington, Halton             | 1    
+Scheduler                                          | Alliston, Simcoe region        | 1    
+Scientist, Radiochemistry                          | Hamilton region, Ontario       | 1    
+Scrum Master                                       | Waterloo, Waterloo region      | 1    
+Software Developer/Engineer                        | Aurora, York region            | 1    
+Software Developer/Engineer                        | Caledon East, Peel region      | 1    
+Software Developer/Engineer                        | Christie, City of Toronto      | 1    
+Software Developer/Engineer                        | Church and Wellesley, Cit...   | 1    
+Software Developer/Engineer                        | Dundas, Hamilton region        | 1    
+Software Developer/Engineer                        | East York, Toronto             | 1    
+Software Developer/Engineer                        | Lawrence Park, City of To...   | 1    
+Software Developer/Engineer                        | Maple, York region             | 1    
+Software Developer/Engineer                        | Newmarket, York region         | 1    
+Software Developer/Engineer                        | North York, Toronto            | 1    
+Software Developer/Engineer                        | Stouffville, York region       | 1    
+Software Developer/Engineer                        | Stratford, Perth region        | 1    
+Software Developer/Engineer                        | Swansea, City of Toronto       | 1    
+Software Developer/Engineer                        | The Beaches, City of Toronto   | 1    
+Software Developer/Engineer                        | Thornhill, York region         | 1    
+Software Developer/Engineer                        | Vaughan, York region           | 1    
+Software Developer/Engineer                        | Waterdown, Halton              | 1    
+Software Developer/Engineer                        | Woodbridge, York region        | 1    
+Software Development Contractor                    | Toronto, Ontario               | 1    
+Software Development Intern                        | Etobicoke, Toronto             | 1    
+Tax Accountant                                     | Burlington, Halton             | 1    
+Technical Consultant                               | Toronto, Ontario               | 1    
+User support technician                            | Hamilton region, Ontario       | 1    
+-----------------------------------------------------------------------------------------------
+🚀 GRAND TOTAL UNIQUE ACTIVE OPPORTUNITIES ACCESSIBLE: 298
+===============================================================================================
+
+🔗 ACCESSIBLE APPLICATION DIRECTORY INDEX
+===============================================================================================
+[1] Software Engineer
+    🏢 Company:  Parallelz
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5752228563?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[2] Software Engineer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5738168620?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[3] Software Engineer
+    🏢 Company:  Rockstar
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5441676962?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[4] Software Engineer
+    🏢 Company:  Fiserv
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744299794?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[5] Software Engineer
+    🏢 Company:  RBGlobal
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5703801168?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[6] Software Engineer
+    🏢 Company:  Alquemy
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5764667329?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[7] Software Engineer
+    🏢 Company:  Parallelz
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5753078394?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[8] Software Engineer
+    🏢 Company:  Partner Experience XML Feed
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/4801468900?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[9] Software Engineer
+    🏢 Company:  PocketHealth
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5758940917?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[10] Software Engineer
+    🏢 Company:  Marble Technology
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5750982141?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[11] Software Engineer
+    🏢 Company:  Roadpost
+    📍 Location: Swansea, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5716191389?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[12] Software Engineer
+    🏢 Company:  Relay
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5398933961?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[13] Software Engineer
+    🏢 Company:  RBGlobal
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5703832193?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[14] Software Engineer
+    🏢 Company:  Magical
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769690023?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[15] Software Engineer
+    🏢 Company:  RAVL
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751069723?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[16] Software Engineer
+    🏢 Company:  AutoTrader.ca
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5763802660?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[17] Embedded Software Engineer
+    🏢 Company:  ExtentCom
+    📍 Location: Richmond Hill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5254646475?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[18] Software Engineer, AI
+    🏢 Company:  Calabrio
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5753322583?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[19] Software Engineer - API
+    🏢 Company:  CMiC
+    📍 Location: Concord, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742776624?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[20] C++ Software Engineer
+    🏢 Company:  Aversan
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5744857292?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[21] Intermediate Software Engineer
+    🏢 Company:  Jobber
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5703963457?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[22] Agentic Software Engineer
+    🏢 Company:  Insight Global
+    📍 Location: North York, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5717641057?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[23] Software Engineer, Security
+    🏢 Company:  Cohere
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5605067921?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[24] Perception Software Engineer
+    🏢 Company:  Indie Semiconductor
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754735654?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[25] Software Engineer, Education
+    🏢 Company:  Autodesk
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5761048951?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[26] Software Engineering Applications Administrator - SEAA 0603 RD05
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5751834615?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[27] RF, Power & High-Voltage Engineering Intern (12-16 Months)
+    🏢 Company:  Communications & Power Industries
+    📍 Location: Georgetown, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5669954660?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[28] RF, Power & High-Voltage Engineering Intern (12-16 Months)
+    🏢 Company:  Communications and Power Ind. Canada Inc
+    📍 Location: Georgetown, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765479867?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[29] Platform Engineer - Hybrid Work
+    🏢 Company:  Sowelo Consulting sp. z o.o.
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768361247?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[30] Platform Engineer - Hybrid Work
+    🏢 Company:  Sowelo Consulting
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769734809?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[31] Student, Traffic Engineering
+    🏢 Company:  Town of Caledon
+    📍 Location: Caledon East, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763800296?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[32] ENGINEER III TECHNICAL SERVICES
+    🏢 Company:  Kingspan Insulated Panels Ltd
+    📍 Location: Bolton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5762428814?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[33] Alectra | Design Technologist (PWU)
+    🏢 Company:  The MEARIE Group
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754816746?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[34] Software Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5766996082?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[35] Software Engineer
+    🏢 Company:  Gateway Services
+    📍 Location: Guelph, Wellington region
+    🔗 Direct Link: https://www.adzuna.ca/details/5664017526?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[36] Software Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769275582?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[37] Frontend Software Engineer
+    🏢 Company:  Themis Intelligence
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763516402?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[38] Co-Op Student - Software Engineer
+    🏢 Company:  MealSuite
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765614961?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[39] Co-Op Embedded Software Engineer
+    🏢 Company:  Gastronomous Technologies Inc.
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765480631?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[40] Co-Op Student - Software Engineer
+    🏢 Company:  MealSuite
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767988693?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[41] Software Engineering Applications Administrator - SEAA 0603 RD05
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5751837886?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[42] Engineer, AI & Software Testing
+    🏢 Company:  Magna International
+    📍 Location: Christie, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5694739551?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[43] Embedded Systems Developer - Medical Robotics
+    🏢 Company:  Able Innovations
+    📍 Location: Dovercourt Village, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5726598188?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[44] Java Engineer
+    🏢 Company:  Recutify Inc.
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768253839?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[45] Assembly Controls Engineer
+    🏢 Company:  Jatca
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5609225586?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[46] Instrument Operator Technician (1 Year Contract- 1st and 2nd Shift)
+    🏢 Company:  Vital Bio
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5750921804?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[47] HMI Developer - Medical Robotics
+    🏢 Company:  Able Innovations
+    📍 Location: Dovercourt Village, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5730170740?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[48] Principle Systems Engineer
+    🏢 Company:  PerkinElmer
+    📍 Location: Woodbridge, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5690128398?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[49] Platform Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765784224?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[50] Data Engineer-Washington DC
+    🏢 Company:  Serco
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5722611143?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[51] SAP S/4HANA Production Planning (PP) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763519301?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[52] SAP S/4HANA Materials Management (MM) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5763831995?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[53] SAP S/4HANA Production Planning (PP) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5763828475?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[54] SAP S/4HANA Materials Management (MM) Functional Consultant (CA)
+    🏢 Company:  Architecture in Motion Inc.
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763517591?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[55] Embedded Systems Engineer
+    🏢 Company:  SHOTOVER Systems
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5758999410?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[56] Embedded Systems Engineer
+    🏢 Company:  Shotover Systems
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5758314252?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[57] Software Engineer
+    🏢 Company:  Canon Medical Informatics
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5771062037?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[58] Software Engineer, Products
+    🏢 Company:  Jetson Home
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5744483370?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[59] Software Engineer, Internal Tools
+    🏢 Company:  Cambio AI Inc.
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742726041?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[60] Software Engineer L2-4
+    🏢 Company:  Cambio AI
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5743856053?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[61] Software Engineering Co-op
+    🏢 Company:  Acceldata
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5725364407?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[62] Software Engineer, Business Automation
+    🏢 Company:  Jetson Home
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5745464768?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[63] Software Engineer – Threat Protection (C++)
+    🏢 Company:  McAfee
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769682747?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[64] Software Engineer, Platform - Waterloo, Canada
+    🏢 Company:  Speechify
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5706499389?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[65] Software Engineer - Open Data Platform (ODP)
+    🏢 Company:  Acceldata
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5465916153?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[66] Software Development Engineer in Test
+    🏢 Company:  Dialpad
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5738649193?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[67] Software Development Engineer in Test
+    🏢 Company:  Dialpad
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5631042641?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[68] Cloud DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5756170707?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[69] Cloud DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5756166818?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[70] Database Administrator
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5739644250?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[71] Database Administrator
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5739647141?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[72] Intermediate Software Developer - .NET / AWS / Full Stack
+    🏢 Company:  Airbus
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5730695682?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[73] Applied AI Engineer
+    🏢 Company:  Jetson Home
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5745470557?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[74] Intermediate Software Developer - .NET / AWS / Full Stack
+    🏢 Company:  Airbus
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5675511894?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[75] Warehouse Control System (WCS) Developer - Associate
+    🏢 Company:  Cognizant
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5745968619?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[76] Data Engineer-Washington DC
+    🏢 Company:  Serco
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5722611149?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[77] Product Engineer
+    🏢 Company:  FluidAI Medical
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5713879424?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[78] Data Engineer
+    🏢 Company:  Gore Mutual Insurance
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769274782?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[79] Software Developer
+    🏢 Company:  Bridgeport Crew
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5751023874?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[80] Power Distribution Engineer
+    🏢 Company:  GrandBridge Corporation
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768480305?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[81] Software Developer
+    🏢 Company:  BinSentry
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5757661452?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[82] Software Developer
+    🏢 Company:  BinSentry
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5750409326?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[83] AI Systems Engineer
+    🏢 Company:  Dialpad
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5737500287?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[84] SCADA/MES Software Developer - Industrial Automation
+    🏢 Company:  Great Lakes Group
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765481331?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[85] Data Scientist
+    🏢 Company:  ATS Automation
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754418310?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[86] Firmware Developer
+    🏢 Company:  onsemi
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5743802555?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[87] AMR Systems Integrator
+    🏢 Company:  Samuel, Son & Co
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5731687342?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[88] DevOps Engineer
+    🏢 Company:  Sapsol Technologies Inc
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5347907736?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[89] DevOps Engineer
+    🏢 Company:  OceanMD
+    📍 Location: The Beaches, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5711916072?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[90] DevOps Engineer
+    🏢 Company:  Pillway
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742112375?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[91] Devops Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767704234?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[92] DevOps Engineer
+    🏢 Company:  Broadridge
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5595701915?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[93] DevOps Engineer
+    🏢 Company:  Hanley Wood Media Inc
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5701741618?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[94] DevOps Engineer
+    🏢 Company:  Miratech
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5741113459?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[95] DevOps Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5679990052?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[96] DevOps Engineer
+    🏢 Company:  ShyftLabs
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5752285714?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[97] DevOps Engineer
+    🏢 Company:  OMERS
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5739115735?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[98] DevOps Engineer
+    🏢 Company:  S&P Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5648237065?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[99] DevOps Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754093313?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[100] DevOps Engineer
+    🏢 Company:  Capgemini
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5740771953?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[101] Cloud DevOps Engineer
+    🏢 Company:  Forhyre
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/3247271440?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[102] Cloud DevOps Engineer
+    🏢 Company:  Forhyre
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744482944?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[103] DevOps Engineer I
+    🏢 Company:  Paymentus
+    📍 Location: Richmond Hill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5694790641?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[104] Kafka DevOps Engineer
+    🏢 Company:  Citigroup
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5599802837?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[105] DevOps Engineer - Hybrid
+    🏢 Company:  Jay Analytix
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754281706?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[106] DevOps Engineer - Ansible Developer
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5742022842?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[107] DevOps Engineer – Mobile Platforms
+    🏢 Company:  Tangentia
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744861941?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[108] 25-026 DevOps Engineer
+    🏢 Company:  Morson
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5051974158?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[109] AI/ML DevOps Engineer
+    🏢 Company:  CI Financial
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5665696843?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[110] DevOps Engineer - Canada Wide
+    🏢 Company:  Newton
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5680555049?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[111] Enterprise Application DevOps Engineer
+    🏢 Company:  eBay
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5728455822?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[112] DevOps Engineer (CI/CD & DevSecOps)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751629278?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[113] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754286133?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[114] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5754297623?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[115] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754285294?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[116] Platform DevOps Engineer - Toronto, ON - DESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754288834?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[117] DevOps Engineer - 6 Months Contract
+    🏢 Company:  Venterra Realty
+    📍 Location: Richmond Hill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5757644661?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[118] Intermediate AI-Enabled DevOps Engineer
+    🏢 Company:  PointClickCare
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5709624627?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[119] DevOps Engineer - New Grad 2026
+    🏢 Company:  Cerebras
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751077087?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[120] AWS DevOps Engineer – AWS CDK & GitHub Actions
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: East York, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5766299790?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[121] DevOps Engineer (Network and Cloud Operations)
+    🏢 Company:  Healthcare of Ontario Pension Plan
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5589673512?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[122] DevOps Engineer – JBoss, Java Migration & SSO (RHEL 9)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5752617735?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[123] DevOps & Security Engineer
+    🏢 Company:  Reflow
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5722067751?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[124] Platform Reliability Engineer - Toronto, ON - PESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754302242?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[125] Platform Reliability Engineer - Toronto, ON - PESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754310744?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[126] Platform Reliability Engineer - Toronto, ON - PESS
+    🏢 Company:  NavitasPartners
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5754309187?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[127] Software Developer
+    🏢 Company:  Equitable Bank
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767156748?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[128] Software Developer
+    🏢 Company:  ShyftLabs
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5746736815?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[129] Software Developer
+    🏢 Company:  Profound Medical
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769272872?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[130] Software Developer
+    🏢 Company:  Profound Medical
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5770942402?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[131] Software Developer
+    🏢 Company:  Air-tek
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5576463332?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[132] Software Developer
+    🏢 Company:  Sync.com
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5679481429?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[133] Software Developer
+    🏢 Company:  Advanced Tech Search - QuantumScale
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5746372438?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[134] Software Developer
+    🏢 Company:  Conavi Medical
+    📍 Location: Lawrence Park, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5695933544?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[135] Software Developer
+    🏢 Company:  Conavi Medical
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5756168973?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[136] Software Developer
+    🏢 Company:  Part3
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5007625630?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[137] Software Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5679990050?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[138] Software Developer
+    🏢 Company:  BMO
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5749747081?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[139] Software Developer
+    🏢 Company:  Sync.com
+    📍 Location: Unionville, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5594732067?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[140] Software Developer
+    🏢 Company:  Fidelity International
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5704720606?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[141] Software Developer
+    🏢 Company:  7shifts
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5765983977?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[142] Software Developer
+    🏢 Company:  Courtney1
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5754845819?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[143] Software Developer
+    🏢 Company:  Autodesk
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5722607604?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[144] Software Developer
+    🏢 Company:  Meridian Credit Union Limited
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5760482557?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[145] Software Developer - Integration
+    🏢 Company:  Genetec
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5742061092?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[146] Software Developer - Intermediate
+    🏢 Company:  Innosystech Inc
+    📍 Location: Regent Park, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5770837311?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[147] Security Software Developer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Unionville, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768360912?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[148] Software Developer II
+    🏢 Company:  Bentley Systems
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5691771719?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[149] Software Developer III
+    🏢 Company:  Moneris
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5739141963?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[150] AVP, Software Developer
+    🏢 Company:  State Street
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769791720?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[151] Software Developer (Toronto)
+    🏢 Company:  DV Trading
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5713890455?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[152] Software Developer (Toronto)
+    🏢 Company:  DV Trading
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5745463164?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[153] Software Development Contractor
+    🏢 Company:  Releady
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5694833695?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[154] Software Developer II
+    🏢 Company:  Moneris
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5735478030?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[155] Software Developer
+    🏢 Company:  Portfolio+
+    📍 Location: Stouffville, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5718811904?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[156] Software Developer, Provisioning
+    🏢 Company:  Robinhood
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5743833745?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[157] Intermediate Software Developer
+    🏢 Company:  Environics Analytics
+    📍 Location: Church and Wellesley, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5767161522?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[158] Embedded Systems Validation & Integration Engineer
+    🏢 Company:  Finlink Group
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763518436?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[159] Scheduler
+    🏢 Company:  Stevenson Memorial Hospital
+    📍 Location: Alliston, Simcoe region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769741607?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[160] Dispatcher
+    🏢 Company:  Dr HVAC
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765480439?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[161] Systems Analyst
+    🏢 Company:  Maritime Ontario Freightworks
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5742112807?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[162] Systems Analyst
+    🏢 Company:  Maritime Ontario Freightworks
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5765475998?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[163] GIS & Utility Systems Integration Engineer
+    🏢 Company:  Qualus
+    📍 Location: Bolton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5766401875?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[164] Software Developer (Embedded)
+    🏢 Company:  ATS Automation
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5713644938?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[165] Software Development Intern
+    🏢 Company:  Birdseye Solutions
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5760464304?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[166] Software Developer (Backend) - Contract - Hybrid
+    🏢 Company:  Pelmorex
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5753600852?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[167] Software Developer (6 Month Contract)
+    🏢 Company:  Meridian Credit Union Limited
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5746737062?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[168] Java Engineer
+    🏢 Company:  TalentOla
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769543035?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[169] IT Consultant
+    🏢 Company:  Pierre Strand
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5329722773?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[170] Mechanical Engineering Draftsperson
+    🏢 Company:  Mafna Air Technologies Inc
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5680432267?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[171] Technology Analyst - Angular Developer
+    🏢 Company:  Infosys
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5760482751?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[172] Technology Analyst - Java Developer
+    🏢 Company:  Infosys
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5760475122?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[173] Technical Writer II
+    🏢 Company:  Bentley Systems
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5707369432?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[174] Technical Writer II
+    🏢 Company:  Bentley Systems
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5709108336?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[175] Test Development Engineer
+    🏢 Company:  TransUnion
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5752406526?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[176] .Net Engineer/Angular/ 6 Month Contract
+    🏢 Company:  Kelly Services
+    📍 Location: Guelph, Wellington region
+    🔗 Direct Link: https://www.adzuna.ca/details/5761049194?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[177] User support technician
+    🏢 Company:  Not Listed
+    📍 Location: Hamilton region, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5716596164?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[178] Co-Op Electrical Engineer
+    🏢 Company:  Gastronomous Technologies Inc.
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765481217?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[179] Marketing Specialist
+    🏢 Company:  Appficiency
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769270490?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[180] Application Development & Support Specialist
+    🏢 Company:  PHD Solutions
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5761230003?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[181] CRM Specialist
+    🏢 Company:  VDI Networks
+    📍 Location: Stoney Creek, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5769274145?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[182] Production Engineer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765784191?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[183] evTOC Applications Engineer
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5726215648?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[184] Process / Applications Engineer
+    🏢 Company:  Anaergia
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5650484538?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[185] Process / Applications Engineer
+    🏢 Company:  Anaergia
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5747442662?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[186] MSP Technician
+    🏢 Company:  NetAccess Systems Inc.
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5746375018?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[187] Software Engineer
+    🏢 Company:  Advanced Office Solutions
+    📍 Location: Grimsby, Niagara
+    🔗 Direct Link: https://www.adzuna.ca/details/5742554316?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[188] Software Engineer
+    🏢 Company:  AOS
+    📍 Location: Grimsby, Niagara
+    🔗 Direct Link: https://www.adzuna.ca/details/5746759455?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[189] Scientist, Radiochemistry
+    🏢 Company:  AstraZeneca
+    📍 Location: Hamilton region, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5749734291?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[190] Application Specialist
+    🏢 Company:  Hamilton Health Sciences
+    📍 Location: Hamilton region, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767211242?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[191] Process Engineer (1 year Fixed Term)
+    🏢 Company:  onsemi
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5754729358?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[192] Platform Engineer
+    🏢 Company:  Providius
+    📍 Location: Hamilton, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767973752?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[193] Co-Op Full Stack Developer
+    🏢 Company:  Gastronomous Technologies Inc.
+    📍 Location: Oakville, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5765480797?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[194] GrandBridge Energy | Power Distribution Engineer
+    🏢 Company:  The MEARIE Group
+    📍 Location: Brantford, Brant region
+    🔗 Direct Link: https://www.adzuna.ca/details/5768496578?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[195] Full Stack Engineer
+    🏢 Company:  Canada Coaster
+    📍 Location: Dundas, Hamilton region
+    🔗 Direct Link: https://www.adzuna.ca/details/5758356212?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[196] Tax Accountant
+    🏢 Company:  Evertz Microsystems Limited
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5662044718?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[197] Specialist, Project Engineering
+    🏢 Company:  L3Harris
+    📍 Location: Waterdown, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5689540160?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[198] Mechanical Production Tech
+    🏢 Company:  Circuit Check
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5700477679?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[199] SFMC/Data Cloud Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5732181876?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[200] Salesforce Marketing Cloud Developer
+    🏢 Company:  Komforce
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5736080189?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[201] Salesforce Marketing Cloud Developer
+    🏢 Company:  Komforce
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769271363?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[202] Salesforce Marketing Cloud Developer
+    🏢 Company:  McKesson
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5763834010?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[203] Salesforce Marketing Cloud Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5681958731?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[204] Business Development Representative - Google Cloud
+    🏢 Company:  Teleperformance
+    📍 Location: Davisville, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/4725861873?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[205] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Vaughan, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755406649?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[206] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Maple, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755413858?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[207] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Concord, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755400248?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[208] Data Engineer
+    🏢 Company:  Virtusa
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5728358970?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[209] Salesforce Developer – Financial Services Cloud (FSC)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5765241113?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[210] Technology and Innovation - Salesforce Developer, Revenue Cloud and CPQ
+    🏢 Company:  Riveron
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5724449585?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[211] Enterprise Account Executive
+    🏢 Company:  LocalStack
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5719845340?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[212] Data Engineer
+    🏢 Company:  Virtusa
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5751025509?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[213] AWS Backend Developer
+    🏢 Company:  Lioness Strategic Solutions
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5737493705?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[214] Back End Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5744299196?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[215] Founding Business Development Rep (AI Cloud US/CA)
+    🏢 Company:  Featherless AI
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5760317007?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[216] SFMC Developer
+    🏢 Company:  Insight Global
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5755173001?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[217] Full Stack .NET Developer
+    🏢 Company:  Atlantis IT group
+    📍 Location: Regent Park, City of Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5762670231?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[218] Salesforce Solutions Associate
+    🏢 Company:  StorageVault Canada Inc.
+    📍 Location: Burlington, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5740332411?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[219] Graduate Sales Development Representative - Canada (Remote)
+    🏢 Company:  Canonical
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754286198?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[220] Java Application Engineer
+    🏢 Company:  Miratech
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5756838649?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[221] Cloud Engineer
+    🏢 Company:  GPL Technologies
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5473292006?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[222] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Aurora, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755400376?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[223] Junior Full Stack Developer (.NET / Cloud)
+    🏢 Company:  Finlink Group
+    📍 Location: Newmarket, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5755406564?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[224] DevOps Data Engineer
+    🏢 Company:  Royal Bank of Canada
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5702771256?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[225] JAVA Full Stack
+    🏢 Company:  Virtusa
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767125317?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[226] Cloud Security Engineer - BFSI - 0604 AS 6
+    🏢 Company:  NavitasPartners
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5753029324?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[227] Oracle Certified Java Developer
+    🏢 Company:  Fedco International
+    📍 Location: Brampton, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5232875999?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[228] Cloud Security Engineer - BFSI - 0604 AS 6
+    🏢 Company:  NavitasPartners
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5753071629?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[229] Machine Learning Engineer
+    🏢 Company:  Insight Global
+    📍 Location: Etobicoke, Toronto
+    🔗 Direct Link: https://www.adzuna.ca/details/5703336396?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[230] Executive Vice President (EVP), Global Sales
+    🏢 Company:  Appficiency
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5761200460?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[231] Systems Developer - Guidewire
+    🏢 Company:  Co-operators Career
+    📍 Location: Guelph, Wellington region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767115379?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[232] Machine Learning Engineer
+    🏢 Company:  Magna International
+    📍 Location: Milton, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5753580455?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[233] Machine Learning Engineer
+    🏢 Company:  Magna International, Inc
+    📍 Location: Milton, Halton
+    🔗 Direct Link: https://www.adzuna.ca/details/5768760089?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[234] Generative AI Cloud Operations Engineer - Evinova
+    🏢 Company:  AstraZeneca
+    📍 Location: Mississauga, Peel region
+    🔗 Direct Link: https://www.adzuna.ca/details/5648902687?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[235] JavaScript Software Developer
+    🏢 Company:  Thinkoutsidethevalley
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5501921173?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[236] Embedded Software Developer - LED
+    🏢 Company:  Christie Digital
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767118881?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[237] Advanced Embedded Software Developer - Cinema
+    🏢 Company:  Christie Digital
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767133577?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[238] Advanced Embedded Software Developer - Core Platform
+    🏢 Company:  Christie Digital
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767217603?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[239] Software Developer - Fall 2026 Co-op - Custom Development Services
+    🏢 Company:  D2L- Early Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5771058253?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[240] Full Stack Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767967321?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[241] React Developer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5767980415?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[242] Customer Success Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5740330664?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[243] Scrum Master
+    🏢 Company:  Airbus
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5730608660?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[244] Technical Support Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5740337481?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[245] Geophysicist
+    🏢 Company:  CSMC
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5762425897?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[246] Cloud Site Reliability Engineer
+    🏢 Company:  Imagine Communications
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5749969841?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[247] Developer - Internet Applications
+    🏢 Company:  Conceptual
+    📍 Location: Stratford, Perth region
+    🔗 Direct Link: https://www.adzuna.ca/details/5012973325?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[248] API & Integration Developer (AWS/GCP, Kafka)
+    🏢 Company:  Astra North Infoteck Inc.
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5764690099?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[249] Robotics Programmer
+    🏢 Company:  RidgeTech Automation
+    📍 Location: Cambridge, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5654068177?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[250] Embedded Developer
+    🏢 Company:  Role Overview Sera4
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5682396302?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[251] DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5756169604?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[252] DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5756166685?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[253] DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Kitchener, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5757058793?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[254] DevOps Engineer
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5757063017?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[255] Support Engineer - DevOps Products
+    🏢 Company:  Targeted Talent
+    📍 Location: Waterloo, Waterloo region
+    🔗 Direct Link: https://www.adzuna.ca/details/5764250180?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[256] Robotics - Software Development Engineer Intern - 2026 - Toronto
+    🏢 Company:  Amazon Development Centre Canada ULC - K03
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5526736110?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[257] Robotics - Software Development Engineer Intern - 2026 - Toronto
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5528569746?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[258] Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound POPS
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769668982?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[259] Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound POPS
+    🏢 Company:  Amazon Development Centre Canada ULC
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769064210?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[260] Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS), Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5713379716?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[261] Software Development Engineer, Employee Listening
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5767702420?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[262] Software Development Engineer, Employee Listening
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5768585281?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[263] Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5664824226?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[264] Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5690423735?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[265] Software Development Engineer, , Measurement, Ad Tech, and Data Science (MADS), Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5763255439?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[266] Software Development Engineer, Amazon Fulfillment Technologies (AFT) - Outbound/Flow, FOX
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5754744962?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[267] Software Development Engineer, GenAI
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5728866265?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[268] Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5598380604?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[269] Software Development Engineer, Amazon Aurora PostgreSQL
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5723868219?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[270] Software Development Engineer, Amazon Aurora PostgreSQL
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5725354884?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[271] Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5710061483?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[272] Software Development Engineer, Amazon Customer Service
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5755171877?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[273] Software Development Engineer II, Amazon Fulfillment Technologies (AFT) - Workforce Optimization
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5758134938?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[274] Software Development Engineer, GenAI
+    🏢 Company:  Amazon Advertising
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5729520000?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[275] Software Dev Engineer II, Sourcing Performance
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769060045?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[276] Software Development Engineer, AFT Quality
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5769060055?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[277] Software Development Engineer, Amazon Customer Service
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5756614930?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[278] Software Development Engineer, AFT Quality
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5768554932?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[279] Software Development Engineer, Amazon Customer Service
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5768515963?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[280] Software Development Engineer II, Umbrella Training
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5723868220?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[281] Software Development Engineer, Sponsored Products and Brands
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5730085547?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[282] Software Development Engineer, Amazon Customer Service
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5743136750?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[283] Machine Learning Engineer, Amazon Customer Service
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5743136755?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[284] Technical Consultant
+    🏢 Company:  Pariveda
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5701693086?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[285] Software Dev Engineer II, Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5673859752?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[286] Software Dev Engineer II, Measurement, Ad Tech, and Data Science (MADS)
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5753465828?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[287] Software Development Engineer II - Advertising, Amazon, Reporting API
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5640869253?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[288] Software Development Engineer, Sponsored Products and Brands
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5709108321?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[289] Software Development Engineer, Sponsored Products and Brands
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5763800462?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[290] ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs
+    🏢 Company:  Amazon
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5741973387?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[291] AI Full Stack Developer
+    🏢 Company:  Edelman PR Worldwide Canada In
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5730766374?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[292] Software Developer - ProServ (Contract - 8 months)
+    🏢 Company:  Univeris
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5763809221?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[293] Software Developer in Test (Contract) -
+    🏢 Company:  CoreFactor Inc.
+    📍 Location: Thornhill, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5760891289?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[294] Network Test Software Developer - SIMNJP00077799
+    🏢 Company:  Morson
+    📍 Location: Concord, York region
+    🔗 Direct Link: https://www.adzuna.ca/details/5548709098?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[295] RQ00704 - Int. Software Developer
+    🏢 Company:  Source Code
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5771424866?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[296] RQ11115 - Int. Software Developer - CRM
+    🏢 Company:  Source Code
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5731122615?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[297] RQ11115 - Int. Software Developer - CRM (Siebel)
+    🏢 Company:  Source Code
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5764248864?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+[298] RQ11220 - Int. Software Developer - Full Stack
+    🏢 Company:  Source Code
+    📍 Location: Toronto, Ontario
+    🔗 Direct Link: https://www.adzuna.ca/details/5762424044?utm_medium=api&utm_source=ad5e6206
+    --------------------------------------------------------------------------------
+===============================================================================================
+
